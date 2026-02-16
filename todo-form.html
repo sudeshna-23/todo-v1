@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Task</title>
+    <link rel="stylesheet" href="todo.css" />
+</head>
+
+<body>
+    <header class="form-header">
+        <h2 id="addTask">Add Task</h2>
+    </header>
+    <section class="form-page">
+        <form id="todoForm">
+            <input type="text" id="titleInput" placeholder="Enter the Title" class="todo-user-input" autocomplete="off">
+            <span class="error-text hidden" id="titleError"></span>
+            <textarea id="detailsInput" placeholder="Add your notes here" rows="4" class="todo-user-input"></textarea>
+            <span class="error-text hidden" id="detailError"></span>
+            <input type="date" id="dateInput" class="todo-user-input"/>
+            <span class="error-text hidden" id="dateError"></span>
+            <div class="button-container">
+                <button type="submit" class="button" id="submitBtn">Add</button>
+                <button type="button" class="button" onclick="goHome()">Cancel</button>
+            </div>
+        </form>
+    </section>
+    <script src="todo.js"></script>
+</body>
+
+</html>
